@@ -1,5 +1,7 @@
 Welcome to the SqueakR wiki!
 
+## Resources
+
 This page serves as a hub for `SqueakR` resources:
 
 -   The `SqueakR` [pkgdown website](https://osimon81.github.io/SqueakR/ "SqueakR Pkgdown Website on GitHub") available through GitHub. Detailed information about its functions can be found under the [Reference](https://osimon81.github.io/SqueakR/reference/index.html "Reference tab on pkgdown") tab. The [Get started](https://osimon81.github.io/SqueakR/articles/SqueakR.html "Getting started tab on pkgdown") the recommended site for learning how to use the package.
