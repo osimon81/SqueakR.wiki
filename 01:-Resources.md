@@ -1,5 +1,3 @@
-Welcome to the SqueakR wiki!
-
 ## Resources
 
 This page serves as a hub for `SqueakR` resources:
