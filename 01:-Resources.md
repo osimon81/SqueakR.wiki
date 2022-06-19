@@ -10,6 +10,8 @@ This page serves as a hub for `SqueakR` resources:
 
     -   However, *both sites have separate wikis,* to keep documentation organized.
 
+-   The [SqueakR On Swirl](https://github.com/osimon81/SqueakR-On-Swirl) course GitHub repository. Installing this course will teach you how to use SqueakR within R itself!
+
 -   The [Shiny `SqueakR` Dashboard repository](https://github.com/osimon81/SqueakR-Dashboard "Repository for Shiny SqueakR Dashboard"), and the accompanying [Wiki](https://github.com/osimon81/SqueakR-Dashboard/wiki "SqueakR-Dashboard Wiki") section, which contains documentation for running analysis and visualizing data through the `SqueakR` Shiny dashboard.
 
 -   The [`SqueakR`](https://cran.r-project.org/package=SqueakR "SqueakR Website on CRAN") package itself, and documentation describing its functions, on CRAN.
