@@ -18,8 +18,7 @@ This page serves as a hub for `SqueakR` resources:
 
 ## General Workflow for SqueakR
 
-
-
+```
                                      ┌─────────────────────────┐
                                      │                         │
                                      │   Record data for       │◄──────────────────────────────────────────────────────────┐
@@ -74,6 +73,8 @@ This page serves as a hub for `SqueakR` resources:
                                               │                    │
                                               │                    │
                                               └────────────────────┘
+
+```
 
 ## Contact
 
